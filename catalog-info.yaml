@@ -1,0 +1,15 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: flask-api-test
+  description: |
+    Python APP - flask-api-test
+  annotations:
+    github.com/project-slug: devops-brotherslab/flask-api-test
+    backstage.io/techdocs-ref: dir:.
+    argocd/app-name: flask-api-test
+spec:
+  type: website
+  lifecycle: production
+  owner: group:default/backstage-admin

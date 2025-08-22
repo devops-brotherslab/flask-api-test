@@ -1,0 +1,13 @@
+site_name: flask-api-test
+site_description: 'Main documentation for the flask-api-test'
+repo_url: https://github.com/devops-brotherslab/flask-api-test
+
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+
+# For sidebar navigation on https://backstage.io/, see `microsite/sidebars.json`
+nav:
+  - Overview:
+      - Getting started: 'docs/index.md'
